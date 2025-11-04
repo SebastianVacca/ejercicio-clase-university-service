@@ -1,0 +1,15 @@
+### listar todas las facultades
+GET http://localhost:8080/api/faculties
+
+### listar facultad por id
+GET http://localhost:8080/api/faculties/1
+
+### crear facultades
+POST http://localhost:8080/api/faculties
+Content-Type: application/json
+
+{
+    "code" : 2,
+    "name" : "Mecánica",
+    "address" : "Cra 1 # 2 - 03"    
+}

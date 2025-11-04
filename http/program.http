@@ -1,0 +1,14 @@
+### Crear programas
+POST http://localhost:8080/api/programs
+Content-Type: application/json
+
+{
+    "code" : "2",
+    "name" : "Ingenieria Mecánica",
+    "facultyCode" : 2,
+    "type" : "PROFESIONAL",
+    "active" : true
+}
+
+### Listar por facultad
+GET http://localhost:8080/api/programs/faculty/2
